@@ -30,4 +30,4 @@ COPY ./app /app
 
 # If you kept root and want port 80, leave these two lines:
 EXPOSE 80
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "80"]
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "80", "--no-server-header"]
